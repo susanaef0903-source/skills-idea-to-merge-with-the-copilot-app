@@ -1,3 +1,13 @@
+# Mona’s Bookmark Manager
+
+**Guided GitHub Skills project**
+
+I worked with GitHub Copilot and OpenAI Codex to build and test a bookmark manager using Astro and TypeScript. We verified that saved links and their short codes stayed visible after a page refresh. I reviewed changes, merged pull requests and used GitHub Actions to check the results. We used Playwright to capture the working app and planned search and individual bookmark deletion for a future release.
+
+![The saved GitHub Copilot address alongside its generated Mona short code](submission/demo-proof.png)
+
+[Roadmap](ROADMAP.md) · [Search saved bookmarks](https://github.com/susanaef0903-source/skills-idea-to-merge-with-the-copilot-app/issues/5) · [Delete a single bookmark](https://github.com/susanaef0903-source/skills-idea-to-merge-with-the-copilot-app/issues/6)
+
 <div align="center">
 
 # 🎉 Congratulations susanaef0903-source! 🎉
